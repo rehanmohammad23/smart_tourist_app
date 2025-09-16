@@ -1,0 +1,22 @@
+{
+  "@@locale": "en",
+  "smartTouristSafety": "Smart Tourist Safety",
+  "@smartTouristSafety": {},
+  "touristDigitalId": "Tourist Digital ID",
+  "@touristDigitalId": {},
+  "location": "Location",
+  "@location": {},
+  "emergencyHelp": "Emergency Help",
+  "@emergencyHelp": {},
+  "profile": "Profile",
+  "@profile": {},
+  "emergencyContacts": "Emergency Contacts",
+  "@emergencyContacts": {},
+  "greeting": "Hello {name}",
+  "@greeting": {
+    "description": "Greeting with the user's name",
+    "placeholders": {
+      "name": {}
+    }
+  }
+}

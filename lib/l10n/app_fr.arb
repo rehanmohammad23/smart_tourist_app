@@ -1,0 +1,24 @@
+{
+  "@@locale": "fr",
+  "smartTouristSafety": "Sécurité Touriste Intelligente",
+  "@smartTouristSafety": {},
+  "touristDigitalId": "ID Numérique du Touriste",
+  "@touristDigitalId": {},
+  "location": "Emplacement",
+  "@location": {},
+  "emergencyHelp": "Aide d'Urgence",
+  "profile": "Profil",
+  "@profile": {},
+  "emergencyContacts": "Contacts d'Urgence",
+  "@emergencyContacts": {
+    "description": "Contacts à appeler en cas d'urgence"
+  },
+  "@emergencyHelp": {},
+  "greeting": "Bonjour {name}",
+  "@greeting": {
+    "description": "Greeting with the user's name",
+    "placeholders": {
+      "name": {}
+    }
+  }
+}

@@ -1,32 +1,53 @@
 import 'package:flutter/material.dart';
-import 'pages/splash_page.dart';
-import 'pages/register_page.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:smart_tourist_app/l10n/app_localizations.dart';
 import 'pages/home_page.dart';
-import 'pages/sos_page.dart';
-import 'pages/profile_page.dart';
 
 void main() {
-  runApp(SmartTouristApp());
+  runApp(const MyApp());
 }
 
-class SmartTouristApp extends StatelessWidget {
+class MyApp extends StatefulWidget {
+  const MyApp({super.key});
+
+  static void setLocale(BuildContext context, Locale newLocale) {
+    _MyAppState? state = context.findAncestorStateOfType<_MyAppState>();
+    state?.setLocale(newLocale);
+  }
+
+  @override
+  State<MyApp> createState() => _MyAppState();
+}
+
+class _MyAppState extends State<MyApp> {
+  Locale _locale = const Locale('en');
+
+  void setLocale(Locale locale) {
+    setState(() {
+      _locale = locale;
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Smart Tourist Safety',
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-        scaffoldBackgroundColor: Colors.white,
-      ),
       debugShowCheckedModeBanner: false,
-      initialRoute: '/',
-      routes: {
-        '/': (context) => SplashPage(),
-        '/register': (context) => RegisterPage(),
-        '/home': (context) => HomePage(),
-        '/sos': (context) => SosPage(),
-        '/profile': (context) => ProfilePage(),
-      },
+      locale: _locale,
+      localizationsDelegates: const [
+        AppLocalizations.delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
+      supportedLocales: const [
+        Locale('en'),
+        Locale('hi'),
+        Locale('fr'),
+        Locale('es'),
+        Locale('el'),
+      ],
+      home: HomePage(onLocaleChange: setLocale),
     );
   }
 }

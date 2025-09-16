@@ -1,0 +1,22 @@
+{
+  "@@locale": "hi",
+  "smartTouristSafety": "स्मार्ट टूरिस्ट सुरक्षा",
+  "@smartTouristSafety": {},
+  "touristDigitalId": "पर्यटक डिजिटल आईडी",
+  "@touristDigitalId": {},
+  "location": "स्थान",
+  "@location": {},
+  "emergencyHelp": "आपातकालीन सहायता",
+  "@emergencyHelp": {},
+  "profile": "प्रोफ़ाइल",
+  "@profile": {},
+  "emergencyContacts": "आपातकालीन संपर्क",
+  "@emergencyContacts": {},
+  "greeting": "नमस्ते {name}",
+  "@greeting": {
+    "description": "Greeting with the user's name",
+    "placeholders": {
+      "name": {}
+    }
+  }
+}
